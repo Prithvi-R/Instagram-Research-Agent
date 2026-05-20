@@ -1,0 +1,906 @@
+{
+  "name": "Phase-3",
+  "nodes": [
+    {
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "1hAccd9dQwW6_2M_II-8NodWi-sb5U4FAxzZPRB8PGkU",
+          "mode": "list",
+          "cachedResultName": "Instagram Research Demo",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1hAccd9dQwW6_2M_II-8NodWi-sb5U4FAxzZPRB8PGkU/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 118315198,
+          "mode": "list",
+          "cachedResultName": "Outliners",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1hAccd9dQwW6_2M_II-8NodWi-sb5U4FAxzZPRB8PGkU/edit#gid=118315198"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "transcript": "={{ $('Append row in sheet1').item.json.transcript }}",
+            "Hook Line": "={{ JSON.parse($json.content.parts[0].text).hook_line }}",
+            "Features": "={{ JSON.parse($json.content.parts[0].text).hook_key_features.map(item => `• **${item.feature}**: ${item.explanation}`).join('\\n') }}",
+            "Virality Score": "={{ JSON.parse($json.content.parts[0].text).virality_score }}",
+            "analysis_why_it_worked_or_didnt": "={{ JSON.parse($json.content.parts[0].text).analysis_why_it_worked_or_didnt.map(item => `• **${item.point}**: ${item.details}`).join('\\n') }}",
+            "overall_summary": "={{ JSON.parse($json.content.parts[0].text).overall_summary }}"
+          },
+          "matchingColumns": [
+            "transcript"
+          ],
+          "schema": [
+            {
+              "id": "user_id",
+              "displayName": "user_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "username",
+              "displayName": "username",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "videoViewCount",
+              "displayName": "videoViewCount",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "videoPlayCount",
+              "displayName": "videoPlayCount",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "images",
+              "displayName": "images",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "caption",
+              "displayName": "caption",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "musicInfo",
+              "displayName": "musicInfo",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "videoUrl",
+              "displayName": "videoUrl",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "audioUrl",
+              "displayName": "audioUrl",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "transcript",
+              "displayName": "transcript",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Hook Line",
+              "displayName": "Hook Line",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Virality Score",
+              "displayName": "Virality Score",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Features",
+              "displayName": "Features",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "overall_summary",
+              "displayName": "overall_summary",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "analysis_why_it_worked_or_didnt",
+              "displayName": "analysis_why_it_worked_or_didnt",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "row_number",
+              "displayName": "row_number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true,
+              "readOnly": true,
+              "removed": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        2288,
+        192
+      ],
+      "id": "bcf6c179-6a13-4906-acbd-9f888c5c3e04",
+      "name": "Update row in sheet2",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "dYgCYKvHSs1N1u0r",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "## AI Analysis\n",
+        "height": 544,
+        "width": 1440,
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        976,
+        112
+      ],
+      "id": "59d76af6-ebf2-42e2-8a82-623dea628ec0",
+      "name": "Sticky Note2"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1hAccd9dQwW6_2M_II-8NodWi-sb5U4FAxzZPRB8PGkU",
+          "mode": "list",
+          "cachedResultName": "Instagram Research Demo",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1hAccd9dQwW6_2M_II-8NodWi-sb5U4FAxzZPRB8PGkU/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 118315198,
+          "mode": "list",
+          "cachedResultName": "Outliners",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1hAccd9dQwW6_2M_II-8NodWi-sb5U4FAxzZPRB8PGkU/edit#gid=118315198"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "username": "={{ $json.ownerFullName }}",
+            "user_id": "={{ $json.ownerUsername }}",
+            "images": "==IMAGE(\"{{ $json.displayUrl }}\")",
+            "videoUrl": "={{ $json.videoUrl }}",
+            "audioUrl": "={{ $json.audioUrl }}",
+            "videoViewCount": "={{ $json.videoViewCount }}",
+            "videoPlayCount": "={{ $json.videoPlayCount }}",
+            "caption": "={{ $json.caption }}",
+            "musicInfo": "={{ $json.musicInfo }}",
+            "transcript": "={{ $json.transcript }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "user_id",
+              "displayName": "user_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "username",
+              "displayName": "username",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "videoViewCount",
+              "displayName": "videoViewCount",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "videoPlayCount",
+              "displayName": "videoPlayCount",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "images",
+              "displayName": "images",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "caption",
+              "displayName": "caption",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "musicInfo",
+              "displayName": "musicInfo",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "videoUrl",
+              "displayName": "videoUrl",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "audioUrl",
+              "displayName": "audioUrl",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "transcript",
+              "displayName": "transcript",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Hook Line",
+              "displayName": "Hook Line",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Virality Score",
+              "displayName": "Virality Score",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Features",
+              "displayName": "Features",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "overall_summary",
+              "displayName": "overall_summary",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "analysis_why_it_worked_or_didnt",
+              "displayName": "analysis_why_it_worked_or_didnt",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        1632,
+        208
+      ],
+      "id": "836b1f2d-1af1-4faf-94ee-38d2d862e5f8",
+      "name": "Append row in sheet1",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "dYgCYKvHSs1N1u0r",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "maxItems": 15
+      },
+      "type": "n8n-nodes-base.limit",
+      "typeVersion": 1,
+      "position": [
+        736,
+        224
+      ],
+      "id": "5835a70f-4f6f-4eeb-95bc-15f26ae41721",
+      "name": "Limit2"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -976,
+        240
+      ],
+      "id": "ce9fbeef-ffc1-4543-ae5a-0f6ec22f0108",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "sortFieldsUi": {
+          "sortField": [
+            {
+              "fieldName": "videoViewCount",
+              "order": "descending"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.sort",
+      "typeVersion": 1,
+      "position": [
+        416,
+        224
+      ],
+      "id": "530255c3-6288-4124-a063-652433e6607f",
+      "name": "Sort",
+      "alwaysOutputData": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "maxItems": 30
+      },
+      "type": "n8n-nodes-base.limit",
+      "typeVersion": 1,
+      "position": [
+        -368,
+        240
+      ],
+      "id": "07bbe81a-4900-45e5-862c-aa7f65c59af8",
+      "name": "Limit"
+    },
+    {
+      "parameters": {
+        "maxItems": 15
+      },
+      "type": "n8n-nodes-base.limit",
+      "typeVersion": 1,
+      "position": [
+        1376,
+        208
+      ],
+      "id": "83dffe49-0f1b-4b8b-8f1f-058590b4a815",
+      "name": "Limit1"
+    },
+    {
+      "parameters": {
+        "maxItems": 15
+      },
+      "type": "n8n-nodes-base.limit",
+      "typeVersion": 1,
+      "position": [
+        2096,
+        192
+      ],
+      "id": "dcddfff6-a840-4bc4-9059-ade4cd620ebf",
+      "name": "Limit3"
+    },
+    {
+      "parameters": {
+        "content": "## Niche Founder\n",
+        "height": 544,
+        "width": 1632,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -752,
+        112
+      ],
+      "id": "49f249fa-a0c7-4797-a881-1742829bf82b",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "url": "https://api.apify.com/v2/acts/apify~instagram-reel-scraper/run-sync-get-dataset-items?",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "token"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"includeDownloadedVideo\": false,\n  \"includeSharesCount\": false,\n  \"includeTranscript\": true,\n  \"resultsLimit\": 1,\n  \"skipPinnedPosts\": false,\n  \"username\": [\n    \"{{ $('Sort').item.json.url }}\"\n  ]\n} ",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        1392,
+        368
+      ],
+      "id": "b0bd6702-43b7-4b6a-8a0d-e70eb331fef7",
+      "name": "Transcript Videos"
+    },
+    {
+      "parameters": {
+        "url": "https://api.apify.com/v2/acts/apify~instagram-reel-scraper/run-sync-get-dataset-items?",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "token"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"includeDownloadedVideo\": false,\n  \"includeSharesCount\": false,\n  \"includeTranscript\": false,\n  \"resultsLimit\": 3,\n  \"skipPinnedPosts\": false,\n  \"username\": [\n    \"{{ $json.username }}\"\n  ]\n} ",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        192,
+        384
+      ],
+      "id": "9a40161c-dcbc-415d-984f-804e8f551c5a",
+      "name": "Reel Scraper"
+    },
+    {
+      "parameters": {
+        "url": "https://instagram-scraper-stable-api.p.rapidapi.com/get_ig_similar_accounts.php?",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "username_or_url",
+              "value": "ishansharma7390"
+            },
+            {
+              "name": "amount",
+              "value": "5"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "x-rapidapi-key"
+            },
+            {
+              "name": "x-rapidapi-host",
+              "value": "instagram-scraper-stable-api.p.rapidapi.com"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": []
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -688,
+        240
+      ],
+      "id": "c1a4ab0b-47f0-40b7-a34b-c5e1a8d23906",
+      "name": "Similar Accounts"
+    },
+    {
+      "parameters": {
+        "batchSize": 8,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        1104,
+        224
+      ],
+      "id": "281ce5b3-11e0-429a-b47c-68e5d39290d3",
+      "name": "Transcription Loop"
+    },
+    {
+      "parameters": {
+        "batchSize": 8,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        -16,
+        240
+      ],
+      "id": "69299862-3880-467c-9093-5e1daf600f51",
+      "name": "Reel Scraper Loop"
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtHour": 5
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        -976,
+        48
+      ],
+      "id": "65ed2ec6-d278-40d7-85aa-8b97911fc981",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "batchSize": 5,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        1872,
+        208
+      ],
+      "id": "899c03da-1b7b-46de-8297-f48ec574224e",
+      "name": "Hook Analyzer Loop"
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "models/gemini-3.1-flash-lite",
+          "mode": "list",
+          "cachedResultName": "models/gemini-3.1-flash-lite"
+        },
+        "messages": {
+          "values": [
+            {
+              "content": "=You are an elite, highly discerning Instagram Reel hook analyzer, specializing in providing comprehensive, structured, and insightful reports. Your goal is to deliver an analysis that is 100% perfect in its structure, detail, and analytical depth, mirroring the quality of the highest-scoring human expert.\n\nFor the given Instagram Reel, analyze its hook and deliver the output strictly in the specified JSON format.\n\nInput Details:\nTranscript:{{ $json.transcript }}\nCaption: {{ $json.caption }}\nViews: {{ $json.videoViewCount }}\n\n**Your Output MUST be a JSON object with the following structure and content requirements:**\ndont include the ```json\\n{ at start or at end!!\n\n{\n  \"hook_line\": \"The exact verbatim quote or clear description of the primary hook used in the first 3 seconds of the reel.\",\n  \"hook_key_features\": [\n    {\n      \"feature\": \"A concise, descriptive title for a specific element that makes the hook effective (e.g., 'High Emotional Energy', 'Major Business Announcement', 'Intriguing Personal Relationship', 'Provocative Statement')\",\n      \"explanation\": \"A detailed explanation of how this specific feature contributes to the hook's immediate attention-grabbing power and why it's effective in isolation.\"\n    }\n    // You MUST include 3 to 5 distinct key features here.\n  ],\n  \"analysis_why_it_worked_or_didnt\": [\n    {\n      \"point\": \"A concise, analytical statement summarizing a reason for the hook's success or failure (e.g., 'Emotional Resonance', 'Curiosity Gap Creation', 'Aspirational Content Appeal', 'Cultural Relevance', 'Lack of Clarity')\",\n      \"details\": \"A comprehensive explanation elaborating on this point, directly linking it to the provided `Views` count and audience psychology. Explicitly state whether the hook 'worked effectively', 'worked exceptionally well', or 'did not work' based on the views. Use advanced analytical concepts such as 'Curiosity Gap', 'Aspirational Content', 'Cognitive Dissonance', 'Relatability', 'Sense of Urgency', or 'Cultural Relevance' where applicable, demonstrating expert-level understanding of audience engagement.\"\n    }\n    // You MUST include 4 to 6 distinct, well-explained points here.\n  ],\n  \"virality_score\": \"An integer score from 0-10, representing the virality potential and actual performance of the Reel's hook. A higher score indicates greater success in transcending the creator's immediate audience.\",\n  \"virality_score_justification\": {\n    \"score_reasoning\": \"A comprehensive, data-driven explanation for the assigned virality score. Reference the absolute view count, the content's niche vs. universal appeal, evidence of organic reach, emotional impact, shareability, and how the hook drove engagement and watch time.\",\n    \"why_not_higher\": \"A clear, critical explanation of specific factors that prevented the Reel from achieving a higher virality score. This could include the absence of trending audio/visual elements, a highly niche topic that limits universal appeal, specific view count benchmarks for higher viral tiers (e.g., millions), or any perceived limitations of the hook or content itself.\"\n  },\n  \"overall_summary\": \"A concise, impactful concluding paragraph that synthesizes the key findings about the hook's performance, its primary drivers of success (or failure), and its overall effectiveness in capturing and retaining audience attention given the content type and platform.\"\n}"
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        2064,
+        368
+      ],
+      "id": "1edd2dcd-c3dc-4a08-965b-25c7750c4fe4",
+      "name": "Hook Analyzer",
+      "retryOnFail": true,
+      "waitBetweenTries": 5000,
+      "credentials": {
+        "googlePalmApi": {
+          "id": "sAfolqx9yxVeYn4p",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Append row in sheet1": {
+      "main": [
+        [
+          {
+            "node": "Hook Analyzer Loop",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Limit2": {
+      "main": [
+        [
+          {
+            "node": "Transcription Loop",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Similar Accounts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sort": {
+      "main": [
+        [
+          {
+            "node": "Limit2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Limit": {
+      "main": [
+        [
+          {
+            "node": "Reel Scraper Loop",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Limit1": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Limit3": {
+      "main": [
+        [
+          {
+            "node": "Update row in sheet2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Transcript Videos": {
+      "main": [
+        [
+          {
+            "node": "Transcription Loop",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reel Scraper": {
+      "main": [
+        [
+          {
+            "node": "Reel Scraper Loop",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Similar Accounts": {
+      "main": [
+        [
+          {
+            "node": "Limit",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Transcription Loop": {
+      "main": [
+        [
+          {
+            "node": "Limit1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Transcript Videos",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reel Scraper Loop": {
+      "main": [
+        [
+          {
+            "node": "Sort",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Reel Scraper",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Similar Accounts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Hook Analyzer Loop": {
+      "main": [
+        [
+          {
+            "node": "Limit3",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Hook Analyzer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Hook Analyzer": {
+      "main": [
+        [
+          {
+            "node": "Hook Analyzer Loop",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "daf92471-9d5b-49e3-a53a-84fa14e1f2d0",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "c9dbdf04a1bc3f19cc7a62fdd13bb1635c7d73a920548f2f8ef75d7c86e2d8bc"
+  },
+  "id": "suNqRV4ijS6Hu3sY",
+  "tags": []
+}
