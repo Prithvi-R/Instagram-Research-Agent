@@ -78,5 +78,5 @@ Watch a full demonstration of the workflow canvas, internal node logic, and Goog
 ---
 <br>
 <p align="center">
-  <i>Intern Assignment Submission — Submitted by Prithvi Raj</i>
+  <i>Intern Assignment Submission - Submitted by Prithvi Raj</i>
 </p>
